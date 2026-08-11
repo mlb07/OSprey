@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.DS_Store
+
+# Keep real source and delivery artifacts out of the portfolio repository.
+.env
+.env.*
+*.pdf
+*.xlsx
+*.xls
+*.xlsm
+*.sqlite
+*.sqlite3
+*.db
+*.png
+*.jpg
+*.jpeg
+data/
+raw/
+uploads/
+outputs/
+artifacts/
+
+# CSVs are blocked except for the reviewed fictional example.
+*.csv
+!examples/synthetic_pricing_comps.csv
