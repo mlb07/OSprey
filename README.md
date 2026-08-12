@@ -1,8 +1,10 @@
-# Texas Municipal Bond Extractor — Portfolio Showcase
+# OSprey
+
+### Evidence-first municipal bond extraction and validation
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg)](https://www.python.org/)
 
-I built an evidence-first workflow for turning land-secured municipal bond Official Statements into a reviewable pricing-comps dataset. The production project combined document ingestion, deterministic extraction, field-level source evidence, human review gates, financial validation, and a tightly controlled Excel export.
+I built **OSprey**, an evidence-first workflow for turning land-secured municipal bond Official Statements into a reviewable pricing-comps dataset. The production project combined document ingestion, deterministic extraction, field-level source evidence, human review gates, financial validation, and a tightly controlled Excel export.
 
 For the final internal delivery, I assembled a **37-deal / 98-maturity-row** Texas comp workbook, completed a **407-field source audit**, and ran **17 automated export checks**. The production workbook, source documents, employer materials, credentials, and private development history are intentionally not included here.
 
@@ -31,7 +33,7 @@ The showcase has no runtime dependencies beyond Python 3.11+.
 
 ```bash
 python -m pip install -e .
-texas-muni-showcase examples/synthetic_official_statement.txt \
+osprey examples/synthetic_official_statement.txt \
   --output /tmp/synthetic_pricing_comps.csv
 ```
 
