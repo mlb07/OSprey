@@ -66,4 +66,4 @@ pytest
 
 ## Scope and privacy
 
-This is a compact engineering demonstration, not the production application and not investment research. It does not retrieve documents, automate EMMA access, make credit judgments, or contain real transaction data. See [NOTICE.md](NOTICE.md) and [SECURITY.md](SECURITY.md).
+This is a compact engineering demonstration, not the production application and not investment research. It does not retrieve documents, automate EMMA access, make credit judgments, or contain real transaction data. See [NOTICE.md](NOTICE.md) and [SECURITY.md](docs/SECURITY.md).
